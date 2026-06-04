@@ -1,0 +1,244 @@
+브랜드 : 설화수
+
+기준 레퍼런스 URL : https://www.aesop.com/
+
+프로젝트 정의 요약 : 
+프로젝트 정의
+설화수 공식 웹사이트를 브랜드 경험 중심의 인터랙티브 웹으로 리뉴얼하는 포트폴리오 프로젝트. Figma 디자인 시스템 설계부터 HTML/CSS/JavaScript 구현까지 풀스택 UIUX 역량 증명을 목표로 한다.
+프로젝트 목표
+설화수의 한방 철학과 한국 전통 미감을 스크롤 기반 인터랙티브 경험으로 구현하여, 방문자가 제품 클릭 전부터 브랜드 세계관에 몰입하도록 설계한다. 글로벌 럭셔리 뷰티 브랜드(Aesop, La Mer) 수준의 디지털 경험 완성도를 목표로 한다.
+
+핵심 발견 :
+발견 1 — 오프라인 경험 자산과 온라인 경험의 단절
+설화수 북촌 플래그십은 건축가 최욱과 3년 협업한 '컬쳐 하우스'로 브랜드 세계관을 오프라인에서 완성도 높게 구현하고 있다. 그러나 공식 웹사이트는 이 자산을 전혀 활용하지 못하며, 방문자는 온라인과 오프라인에서 완전히 다른 설화수를 경험하게 된다.
+발견 2 — 60년 한방 연구 헤리티지가 웹에서 비가시 상태
+설화수는 3000여 가지 한방 성분 연구, 163가지 원료화, 1966년부터 이어진 인삼 화장품 역사라는 강력한 차별 자산을 보유하고 있다. 그러나 이 자산은 웹사이트에서 하위 메뉴 텍스트 수준으로만 처리되어 실질적으로 브랜드 신뢰 구축에 기여하지 못하고 있다.
+발견 3 — 글로벌 럭셔리 경쟁 브랜드와의 디지털 완성도 격차
+Aesop은 에디토리얼 UX, La Mer는 성분 기반 인터랙티브 시각화, 현대카드는 스크롤 기반 브랜드 서사로 각자의 세계관을 디지털에서 완성한다. 설화수는 유사한 브랜드 자산을 보유하고 있음에도 웹 경험에서 이 포지셔닝을 뒷받침하지 못하고 있다.
+발견 4 — 앰버서더 교체마다 흔들리는 브랜드 디지털 아이덴티티
+설화수는 송혜교→로제→임윤아로 앰버서더를 교체해왔으며, 웹사이트 히어로 비주얼이 앰버서더 변경에 따라 전면 교체된다. 브랜드 고유 비주얼 언어 없이 앰버서더 이미지에 의존하는 구조는 장기적 디지털 아이덴티티 구축을 방해한다.
+발견 5 — 타깃 확장(MZ 세대) 전략과 웹 경험의 불일치
+설화수는 "젊고 넓은 고객층 확보"를 위한 리브랜딩을 추진하고 있으나, MZ 세대가 기대하는 브랜드 스토리 탐색, SNS 공유 가능 비주얼, 인터랙티브 발견 경험이 웹사이트에 구현되어 있지 않아 전략과 실행이 불일치하는 상태다.
+
+핵심컨셉 인사이트 요약 : 
+핵심 인사이트 5개
+I-01
+설화수의 진짜 경쟁 우위는 '성분'이 아니라 '시간의 축적'이다
+1966→1987→1997 연대기 자산이 웹에서 비가시 상태. 3000종 성분 연구·163가지 원료화는 어떤 브랜드도 복제 불가한 권위.
+디자인 방향: 히어로에 "Since 1966" 대형 타이포 + 스크롤 타임라인 섹션으로 역사를 제품 진입 전 경험시킨다
+브랜드 경험
+스크롤 타임라인
+헤리티지 섹션
+연도 타이포
+I-02
+성분은 '정보'가 아닌 '경험'으로 전달될 때 구매 신뢰를 만든다
+현재 성분 설명은 이미지+텍스트 나열. La Mer의 바다 켈프 단일 서사처럼 자음단 하나로 브랜드 철학 전체를 체험시켜야 한다.
+디자인 방향: 자음단 5가지 허브 → 파티클 응집 Canvas 애니메이션 + 스크롤 트리거 성분 서사 카드
+신뢰감
+파티클 애니메이션
+성분 서사
+Intersection Observer
+I-03
+오프라인 공간 경험을 웹에 이식하는 것이 설화수 디지털의 핵심 공백이다
+북촌 한옥 플래그십과 웹 사이의 온도 차. 공간의 '고요함'과 한국 미감을 픽셀로 번역해 O2O 경험 연속성을 만든다.
+디자인 방향: 3단 패럴랙스(배경 0.3x / 중경 0.6x / 전경 1.0x) + 800ms ease-out cubic 전환
+브랜드 경험
+3단 패럴랙스
+공간 레이어링
+O2O 연결
+I-04
+럭셔리 웹에서 '절제'는 미학이 아니라 포지셔닝 전략이다
+Aesop의 "럭셔리는 조용하다" 원칙을 사이트 구조 전체 결정의 기준으로 삼아야 한다. 섹션당 요소 3개 이하 원칙 적용.
+디자인 방향: 섹션당 최대 3요소 / 히어로 여백 120px 이상 / 프로모션 배너 전면 제거
+레이아웃
+3요소 원칙
+120px 마진
+배너 제거
+I-05
+디지털 아이덴티티는 앰버서더가 아닌 '한국 미감의 현대적 번역'에서 나와야 한다
+앰버서더 교체마다 히어로가 전면 교체되는 구조적 취약점. 조선 백자·먹·골드 3색 + 전통 서체로 앰버서더 독립적 시스템을 구축한다.
+디자인 방향: 3색 팔레트 고정 + Display Font 1종 + SVG 매화 패턴 구분선으로 완결된 비주얼 시스템
+시스템
+3색 팔레트
+SVG 문양
+전통 서체
+
+리서치 조사 분석 요약 : 
+[리서치요약] — 04 문제정의 / 05 인사이트 도출 붙여넣기용
+핵심 발견 5개
+발견 1 — 오프라인 경험 자산과 온라인 경험의 단절
+설화수 북촌 플래그십은 건축가 최욱과 3년 협업한 '컬쳐 하우스'로 브랜드 세계관을 오프라인에서 완성도 높게 구현하고 있다. 그러나 공식 웹사이트는 이 자산을 전혀 활용하지 못하며, 방문자는 온라인과 오프라인에서 완전히 다른 설화수를 경험하게 된다.
+발견 2 — 60년 한방 연구 헤리티지가 웹에서 비가시 상태
+설화수는 3000여 가지 한방 성분 연구, 163가지 원료화, 1966년부터 이어진 인삼 화장품 역사라는 강력한 차별 자산을 보유하고 있다. 그러나 이 자산은 웹사이트에서 하위 메뉴 텍스트 수준으로만 처리되어 실질적으로 브랜드 신뢰 구축에 기여하지 못하고 있다.
+발견 3 — 글로벌 럭셔리 경쟁 브랜드와의 디지털 완성도 격차
+Aesop은 에디토리얼 UX, La Mer는 성분 기반 인터랙티브 시각화, 현대카드는 스크롤 기반 브랜드 서사로 각자의 세계관을 디지털에서 완성한다. 설화수는 유사한 브랜드 자산을 보유하고 있음에도 웹 경험에서 이 포지셔닝을 뒷받침하지 못하고 있다.
+발견 4 — 앰버서더 교체마다 흔들리는 브랜드 디지털 아이덴티티
+설화수는 송혜교→로제→임윤아로 앰버서더를 교체해왔으며, 웹사이트 히어로 비주얼이 앰버서더 변경에 따라 전면 교체된다. 브랜드 고유 비주얼 언어 없이 앰버서더 이미지에 의존하는 구조는 장기적 디지털 아이덴티티 구축을 방해한다.
+발견 5 — 타깃 확장(MZ 세대) 전략과 웹 경험의 불일치
+설화수는 "젊고 넓은 고객층 확보"를 위한 리브랜딩을 추진하고 있으나, MZ 세대가 기대하는 브랜드 스토리 탐색, SNS 공유 가능 비주얼, 인터랙티브 발견 경험이 웹사이트에 구현되어 있지 않아 전략과 실행이 불일치하는 상태다.
+
+가장 중요한 현재 문제
+"브랜드가 가진 이야기의 깊이와, 웹이 전달하는 이야기의 깊이 간 극심한 격차"
+설화수는 오프라인 공간, 제품 철학, 성분 연구에서 독보적인 브랜드 자산을 보유하고 있다. 그러나 웹사이트는 이 자산을 제품 판매 카탈로그 수준으로 축소시키고 있으며, 방문자가 브랜드 세계관에 진입하기 전 이탈하도록 설계된 구조적 문제를 갖고 있다.
+
+기준 레퍼런스 디자인 시스템 추출 요약 : 
+① 폰트 시스템
+항목추출값근거/확인 위치확정 여부Display 폰트명Zapf Humanist 601 (Bitstream판 Optima)Fonts In Use — https://fontsinuse.com/uses/20234 "The site uses Suisse Int'l and Zapf Humanist, Bitstream's version of Optima"✅ 확정Body 폰트명Suisse Int'l (Swiss Typefaces, Ian Party 설계)Fonts In Use 동일 출처 + 실제 woff2 파일 경로 확인: aesop.com/assets/fonts/Suisse/SuisseIntl-Regular-WebS.woff2✅ 확정로고 폰트명Zapf Humanist 601 (= Optima)Fonts In Use: "Optima is also the logo typeface"✅ 확정패키지 폰트명Neue Helvetica (여러 스타일)Fonts In Use: "Packages use several styles of Neue Helvetica"✅ 확정 (웹 미적용)Display 두께Roman / Demi / Bold (3종 확인)MyFonts Zapf Humanist 601 패밀리 페이지✅ 확정Body 두께Regular / Medium / SemiBoldSuisseIntl 웹폰트 woff2 파일명 패턴 (Regular 확인)✅ 확정 (Regular 확정, 나머지 추가 확인 필요)Hero Title 크기확인 필요직접 DevTools 접근 불가, 화면 측정 미완료❌ 확인 필요Section Title 크기확인 필요동일 이유❌ 확인 필요Body 크기확인 필요동일 이유❌ 확인 필요행간(line-height)확인 필요동일 이유❌ 확인 필요자간(letter-spacing)확인 필요동일 이유❌ 확인 필요
+
+② 컬러 시스템
+항목추출값근거/확인 위치확정 여부배경색 계열노란빛 단색 (muted yellow/beige)NNg 분석 2023: "monochromatic color palette…muted yellows used for the background" — https://www.nngroup.com/articles/why-does-a-design-look-good-part2/✅ 확정 (색상 계열)배경색 HEX 정밀값확인 필요color-hex.com 유사 팔레트 #d3d1d4, #ffefb5 등 근사치 존재하나 실측값 아님❌ 확인 필요텍스트 주색어두운 갈색-블랙 계열NNg 분석 스크린샷, color-hex.com aesop 팔레트 #544d4b / #69615f✅ 확정 (계열), HEX 정밀값 확인 필요호버 배경배경 대비 약간 어두운 동일 색상 계열NNg: "the hover state…slight variations differentiate"✅ 확정 (원칙)액센트 컬러없음 (단색 원칙)NNg: "monochromatic color palette" — 추가 강조색 없음✅ 확정
+
+③ 레이아웃 & 그리드
+항목추출값근거/확인 위치확정 여부컬럼 수3컬럼 그리드 (product listing 기준)NNg 분석: "Aesop leverages a three-column grid…" + 스크린샷 증거✅ 확정컨테이너 max-width확인 필요DevTools 미접근❌ 확인 필요좌우 마진/패딩확인 필요DevTools 미접근❌ 확인 필요섹션 패딩 (상하)확인 필요DevTools 미접근❌ 확인 필요카드 패딩/갭확인 필요DevTools 미접근❌ 확인 필요이미지 비율정방형(1:1) 또는 세로형(3:4, 4:5)NNg: "symmetrical imagery", "consistent heights" + product 이미지 정방형 확인✅ 확정 (원칙), 정밀 비율 확인 필요레이아웃 기조1컬럼 풀블리드 히어로 + 3컬럼 제품 그리드Work&Co 케이스스터디 + NNg 분석 조합✅ 확정
+
+④ 버튼 & UI 컴포넌트
+항목추출값근거/확인 위치확정 여부버튼 스타일텍스트 링크 스타일 (아웃라인 없음) 또는 thin borderNNg: "the Filter by button" 스크린샷에서 thin border 버튼 확인✅ 확정 (기조)버튼 높이/패딩확인 필요DevTools 미접근❌ 확인 필요버튼 border-radius0px 또는 최소 (sharp)NNg 스크린샷 시각 확인 (둥근 모서리 없음)✅ 확정 (원칙), px값 확인 필요네비게이션shoppable nav (제품 직접 탐색 가능)Work&Co 케이스스터디: "A 'shoppable navigation'"✅ 확정 (기능 원칙)
+
+⑤ 모션 & 인터랙션
+항목추출값근거/확인 위치확정 여부전환 무드"calm transitions", 최소 모션Work&Co: "Elegant motion design creates calm transitions that mirror a relaxing in-store experience"✅ 확정모션 강도subtle — 강한 애니메이션 없음NNg 분석 + Work&Co 케이스스터디 일치✅ 확정easing / duration확인 필요DevTools 미접근❌ 확인 필요호버 효과색상 변화 (단일 계열 내)NNg: "hover state…slight variations"✅ 확정 (원칙)
+
+⑥ 레이아웃 섹션별 분석
+섹션구조타이포 특징이미지 방식여백 리듬인터랙션Hero풀블리드 1컬럼 / 이미지 전면 배치컨셉 문장 1줄 오버레이 (Zapf Humanist)풀스크린 고해상도 정지 이미지좌우 여백 없음 (풀블리드)subtle 텍스트 페이드인Product listing3컬럼 그리드 / 정방형 카드제품명(소문자) + 카테고리 캡션정방형 배경 없는 제품 사진컬럼 간 균등 gutter호버 시 약간 어두운 배경 전환Editorial/Story1컬럼 또는 2컬럼 에디토리얼Zapf Humanist 헤드라인 + Suisse Int'l 본문와이드 에디토리얼 이미지상하 여백 충분스크롤 진입 시 subtle fadeNavigation상단 고정 미니멀 바Suisse Int'l 소문자 메뉴없음최소 높이호버 언더라인Product detail2컬럼 (이미지 왼쪽 / 정보 오른쪽)제품명 Zapf Humanist, 설명 Suisse Int'l제품 이미지 여러 장상하 패딩 여유 있음이미지 슬라이드
+
+⑦ 확정값 요약 vs 확인 필요값 목록
+✅ 확정값 (다음 단계 적용 가능)
+
+Display 폰트: Zapf Humanist 601 (Bitstream/Optima)
+Body 폰트: Suisse Int'l (Swiss Typefaces)
+로고 폰트: Zapf Humanist 601
+컬러 팔레트 원칙: 단색(monochromatic), 노란빛/베이지 계열 배경
+텍스트 컬러 계열: 어두운 갈-블랙 (warm dark)
+레이아웃 기조: 1컬럼 풀블리드 히어로 + 3컬럼 제품 그리드
+이미지 기조: 정방형(1:1) 또는 세로형, 배경 없는 클린 컷
+모션 원칙: calm, subtle, 최소 — 강한 전환 없음
+버튼 원칙: 아웃라인 없거나 thin border, border-radius 없음(sharp)
+절제 원칙: 프로모션 배너 없음, 요소 수 최소화
+
+❌ 확인 필요값 (DevTools 직접 접근 필요)
+
+Hero Title font-size / line-height / letter-spacing (px)
+Section Title font-size / line-height
+Body font-size / line-height (px)
+컨테이너 max-width (px)
+좌우 마진/패딩 (px)
+섹션 상하 패딩 (px)
+카드 내부 패딩 / 카드 간 갭 (px)
+이미지 정밀 비율 (예: 100%, 125%, 133%)
+버튼 높이 / 패딩 (px)
+배경색 HEX 정밀값
+텍스트 주색 HEX 정밀값
+모션 easing curve / duration (ms)
+
+
+⑧ 설화수 리뉴얼 적용 기준
+항목Aesop 확인값설화수 적용 기준Figma Token 이름Display 폰트Zapf Humanist 601Noto Serif KR Bold (한국어) / Libre Baskerville (영문) — 동급 human-ist seriffont/displayBody 폰트Suisse Int'lPretendard Regular (한국어) / DM Sans (영문) — 동급 clean grotesquefont/body배경색 원칙muted yellow-beige 단색#F9F6F0 (조선 백자 흰빛) — 동일 원칙의 한국화color/bg-base텍스트색 원칙warm dark (갈-블랙 계열)#2C2A26 (먹색) — 동일 계열color/text-primary액센트 원칙없음 (단색 원칙)#B8975A (은은한 골드) — 1개 액센트만 허용color/accent레이아웃 기조1컬럼 풀블리드 + 3컬럼 그리드동일 구조 유지layout/hero, layout/grid이미지 기조클린컷 정방형/세로형동일 — 한옥 공간 사진 추가image/ratio모션 원칙calm, subtleease-out cubic 600~800ms — 동일 원칙의 수치화motion/ease, motion/duration버튼 원칙sharp, thin borderborder-radius: 0px / border: 1px solid #2C2A26comp/button절제 원칙배너 없음, 3요소 이하섹션당 최대 3요소, 프로모션 배너 전면 제거—
+
+디자인 시스템 등록 요약 : 
+등록된 Color Styles (7개) — 확정
+color/bg-base
+#F9F6F0 조선 백자 흰빛 — 배경 전용
+확정
+color/bg-surface
+#F0EDE5 — 카드·섹션 서피스
+확정
+color/text-primary
+#2C2A26 먹색 — 제목·본문 주색
+HEX 정밀값 보류
+color/text-secondary
+#6B6560 — 서브 텍스트·캡션
+확정
+color/accent
+#B8975A 은은한 골드 — CTA·호버 (1개만)
+확정
+color/border
+#2C2A26 — 버튼·구분선 1px thin
+확정
+color/hover-overlay
+#E8E4DC — 호버 배경 오버레이
+확정
+등록된 Text Styles (8개) — 폰트명 확정 / 크기 보류
+text/display
+text/heading-lg
+text/heading-md
+text/body
+text/body-sm
+text/caption
+text/button
+text/nav
+Display 계열 → Zapf Humanist 601 (Figma 임시: Georgia)
+Body/UI 계열 → Suisse Int'l (Figma 임시: Helvetica Neue)
+⚠ 크기·행간·자간은 DevTools 미측정 → 모든 text/ 스타일에 "확인 필요" 명시됨
+Token 등록 현황 — 확정 / 보류 분류
+✅ 확정 등록 (원칙 기반)
+layout/hero
+layout/grid-cols (3컬럼)
+image/ratio-sq (1:1)
+motion/ease (calm, subtle)
+comp/btn-radius (0px)
+comp/btn-border (1px thin)
+❌ 등록 보류 (DevTools 측정 필요)
+layout/container (max-width px)
+layout/gutter (column-gap px)
+layout/margin-h (좌우 px)
+layout/section-pad (상하 px)
+layout/card-pad / card-gap (px)
+모든 font-size / line-height (px)
+와이어프레임에서 반드시 사용할 Style / Token 목록
+color/bg-base
+color/text-primary
+color/accent
+color/border
+text/display
+text/heading-lg
+text/body
+text/button
+layout/hero
+layout/grid-cols
+image/ratio-sq
+comp/btn-radius
+comp/btn-border
+motion/ease
+보류 항목(크기·여백·px값)은 와이어프레임에서 임시값 사용 → DevTools 측정 후 반드시 일괄 수정
+
+정보구조도 요약 :
+[정보구조도 요약]
+Figma MCP 연결 상태
+정상 연결 (v9ke9Fv6LkyWaUwxz2O1xp)
+Figma 정보구조도 페이지명과 프레임명
+페이지: 09-information-architecture
+프레임: 00 / IA Overview · 01 / Sitemap · 02 / One Page Section Flow · 03 / GNB · Footer · CTA Flow · 04 / User Journey Flow
+
+전체 사이트맵
+Home (원페이지 랜딩) / Products / Brand Story / Ingredient / Space & Experience — Home 내 섹션은 #id 앵커로 연결, 나머지는 별도 라우팅. 포트폴리오 구현 범위는 Home 원페이지 + Products 서브 1개.
+One Page 섹션 순서 (9개 — 변경 불가)
+S01 #hero → S02 #philosophy → S03 #ingredient → S04 #heritage → S05 #collection → S06 #ritual → S07 #space → S08 #cta → S09 #footer
+GNB / Footer 구조
+GNB: sulwhasoo(로고) / 제품 / 브랜드 스토리 / 성분 / 공간 / 제품 탐색(CTA 버튼) — 소문자, Suisse Int'l
+Footer: 로고(좌) / SNS(중) / 최소 사이트맵(우) / 저작권(하단) — 여백 중심
+CTA 흐름
+#hero 없음 → #ingredient "더 알아보기" → #collection "제품 보기" → #ritual "리추얼 시작" → #space "스토어 방문" → #cta "제품 탐색(Primary) + 뉴스레터(Secondary)"
+사용자 탐색 흐름
+1 "이 브랜드가 무엇인가?" → #hero/#philosophy
+2 "왜 다른가?" → #ingredient/#heritage
+3 "무엇이 특별한 제품인가?" → #collection
+4 "어떻게 신뢰할 수 있나?" → #ritual/#space
+5 "지금 무엇을 하면 되나?" → #cta
+섹션별 목적과 우선순위
+브랜드 경험(S01~S04) 최우선 → 제품 탐색(S05~S06) → 공간 증거(S07) → 행동 유도(S08) → 마무리(S09)
+10 와이어프레임에서 반드시 유지할 정보 구조
+9개 섹션 순서 고정 / GNB 소문자 5항목+CTA버튼 / Hero 여백 120px 이상 / 3컬럼 그리드(#collection) / 패럴랙스 레이어 마킹(#space) / 모든 프로모션 배너 제거
+Storytelling Note에 반영할 핵심 흐름
+#hero에 CTA 없음 → 제품은 반드시 철학·성분 뒤에 배치 → #space에 3단 패럴랙스 마킹 → #philosophy에 SVG 획순 드로잉 마킹 → #ingredient에 Canvas 파티클 마킹
+
+문제정의 및 솔루션 방향 요약 : 
+[문제정의요약] — 05 인사이트 도출 붙여넣기용
+핵심 문제 한 문장
+설화수는 오프라인에서 완성된 브랜드 세계관(한옥 플래그십, 60년 한방 헤리티지, 한국 전통 미감)을 보유하고 있지만, 공식 웹사이트는 이 세계관을 이커머스 카탈로그 수준으로 축소시키고 있으며 — 그 결과 방문자는 브랜드와 조우하기도 전에 이탈한다.
+해결해야 할 문제 유형
+브랜드 경험 ★★★ (최우선) / 신뢰감 ★★★ / 정보 탐색 ★★ / 행동 유도 ★
+솔루션 방향 3개
+
+1.오프라인 공간을 스크롤로 걷는다 — 북촌 한옥 공간감을 패럴랙스+느린 전환 모션으로 웹에 이식
+2.성분 하나가 브랜드 전체를 대변한다 — 자음단 성분을 인터랙티브 독립 섹션으로 격상, La Mer 방식으로 철학 전달
+3.브랜드 고유 비주얼 언어를 먼저 구축한다 — 조선 백자·먹·골드 3색 시스템 + 전통 서체 + SVG 문양 패턴으로 앰버서더 독립적 아이덴티티 수립
+

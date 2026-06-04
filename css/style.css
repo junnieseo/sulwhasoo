@@ -1,0 +1,656 @@
+@charset "UTF-8";
+
+/* Design System Tokens */
+:root {
+    --color-bg-base: #F9F6F0; /* 조선 백자 흰빛 */
+    --color-bg-surface: #F0EDE5; 
+    --color-text-primary: #2C2A26; /* 먹색 */
+    --color-text-secondary: #6B6560;
+    --color-accent: #B8975A; /* 은은한 골드 */
+    --color-border: #2C2A26;
+    --color-hover-overlay: #E8E4DC;
+    --color-footer-bg: #1C1A16;
+    --color-footer-text: #F9F6F0;
+
+    --font-display: "Zapf Humanist 601", "Optima", "Noto Serif KR", serif;
+    --font-body: "Suisse Int'l", "Helvetica Neue", "Pretendard", sans-serif;
+
+    --ease-out-cubic: cubic-bezier(0.215, 0.61, 0.355, 1);
+    --duration-base: 800ms;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-bg-base);
+    color: var(--color-text-primary);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .logo, .logo-text, .phil-char {
+    font-family: var(--font-display);
+    font-weight: 700;
+}
+
+/* Utils */
+.text-center { text-align: center; }
+.mb-20 { margin-bottom: 20px; }
+.mb-40 { margin-bottom: 40px; }
+.mt-20 { margin-top: 20px; }
+.mt-40 { margin-top: 40px; }
+.section-padding { padding: 160px 120px; } /* 데스크탑 풀블리드 레이아웃 여백 */
+
+@media (max-width: 1024px) {
+    .section-padding { padding: 120px 60px; }
+}
+@media (max-width: 768px) {
+    .section-padding { padding: 80px 20px; }
+}
+
+/* Animations */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity var(--duration-base) var(--ease-out-cubic),
+                transform var(--duration-base) var(--ease-out-cubic);
+    will-change: opacity, transform;
+}
+.fade-in-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* GNB */
+.gnb {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 24px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    z-index: 100;
+    mix-blend-mode: difference;
+    color: #fff;
+}
+.gnb .logo {
+    font-size: 1.5rem;
+    letter-spacing: 0.05em;
+}
+.gnb nav a {
+    color: inherit;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    font-weight: 500;
+}
+.cta-btn {
+    background: transparent;
+    border: 1px solid currentColor;
+    color: inherit;
+    padding: 12px 24px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 0;
+}
+.cta-btn:hover {
+    background-color: currentColor;
+    color: #000;
+}
+.cta-btn.dark {
+    border-color: var(--color-border);
+    color: var(--color-text-primary);
+}
+.cta-btn.dark:hover {
+    background-color: var(--color-text-primary);
+    color: var(--color-bg-base);
+}
+.cta-btn.light {
+    border-color: var(--color-bg-base);
+    color: var(--color-bg-base);
+}
+.cta-btn.light:hover {
+    background-color: var(--color-bg-base);
+    color: var(--color-text-primary);
+}
+
+/* Hero Section */
+.hero-section {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 120px;
+}
+.hero-video-wrapper {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: -1;
+    overflow: hidden;
+    pointer-events: none;
+}
+.hero-video {
+    width: 100vw; height: 56.25vw;
+    min-height: 100vh; min-width: 177.77vh;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+.hero-accent-line {
+    position: absolute;
+    top: 200px; left: 116px;
+    width: 4px; height: 580px;
+    background-color: var(--color-accent);
+}
+.hero-content {
+    color: #fff;
+    z-index: 1;
+    max-width: 800px;
+    position: relative;
+}
+.hero-meta {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+}
+.hero-line {
+    width: 56px; height: 1px;
+    background-color: #fff;
+    margin-bottom: 24px;
+}
+.hero-title {
+    font-size: 88px;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    letter-spacing: -0.02em;
+}
+.hero-subtitle {
+    font-size: 20px;
+    font-weight: 300;
+    opacity: 0.9;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+.hero-brand {
+    font-size: 16px;
+    letter-spacing: 0.05em;
+}
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px; right: 120px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+}
+.scroll-indicator span {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 12px;
+}
+.scroll-line {
+    width: 1px; height: 60px;
+    background-color: rgba(255,255,255,0.3);
+    position: relative;
+    overflow: hidden;
+}
+.scroll-line::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 50%;
+    background-color: #fff;
+    animation: scrollDown 2s infinite ease-in-out;
+}
+@keyframes scrollDown {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(200%); }
+}
+
+/* Common Section Header */
+.section-header {
+    margin-bottom: 80px;
+    max-width: 900px;
+}
+.section-marker {
+    display: block;
+    font-size: 12px;
+    color: var(--color-accent);
+    margin-bottom: 12px;
+}
+.section-label {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+    color: var(--color-text-secondary);
+}
+.section-line {
+    width: 48px; height: 1px;
+    background-color: var(--color-border);
+    margin-bottom: 24px;
+}
+.section-title {
+    font-size: 64px;
+    line-height: 1.2;
+    margin-bottom: 24px;
+}
+.section-subtitle {
+    font-size: 24px;
+    font-family: var(--font-body);
+    font-weight: 400;
+    margin-bottom: 24px;
+    color: var(--color-text-secondary);
+}
+.section-body {
+    font-size: 18px;
+    line-height: 1.8;
+}
+.section-header.text-center {
+    margin: 0 auto 80px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Philosophy */
+.philosophy-section {
+    position: relative;
+    background-color: var(--color-bg-base);
+    overflow: hidden;
+}
+.philosophy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+}
+.phil-card {
+    border-top: 1px solid var(--color-border);
+    padding-top: 24px;
+}
+.phil-char {
+    font-size: 120px;
+    line-height: 1;
+    margin-bottom: 24px;
+    color: var(--color-accent);
+}
+.phil-info h4 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+.phil-sub {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+    margin-bottom: 16px;
+}
+.phil-desc {
+    font-size: 15px;
+    line-height: 1.6;
+}
+.watermark-bg {
+    position: absolute;
+    top: 50%; right: 5%;
+    transform: translateY(-50%);
+    font-size: 400px;
+    font-family: var(--font-display);
+    color: var(--color-bg-surface);
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+/* Ingredient */
+.ingredient-section {
+    position: relative;
+    background-color: var(--color-bg-surface);
+    color: #ffffff;
+    overflow: hidden;
+}
+.ingredient-bg-video-wrapper {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    z-index: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+.ingredient-bg-video {
+    width: 100vw; height: 56.25vw;
+    min-height: 100vh; min-width: 177.77vh;
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+.ingredient-overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* 어두운 오버레이 */
+}
+.ingredient-content-wrapper {
+    position: relative;
+    z-index: 1;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+/* override section header colors for this section */
+.ingredient-section .section-label,
+.ingredient-section .section-subtitle {
+    color: #ffffff;
+}
+.ingredient-section .section-marker {
+    color: var(--color-accent); /* 골드 유지 혹은 흰색? 골드가 예쁠듯 */
+}
+.ingredient-section .section-line {
+    background-color: #ffffff;
+}
+.ingredient-content {
+    max-width: 800px;
+}
+.ingredient-list {
+    list-style: none;
+}
+.ingredient-list li {
+    padding: 24px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+}
+.ingredient-list li .num {
+    font-size: 13px;
+    color: var(--color-accent);
+    margin-right: 40px;
+}
+.ingredient-list li strong {
+    font-family: var(--font-display);
+    font-size: 24px;
+    width: 240px;
+}
+
+/* Heritage */
+.heritage-section {
+    background-color: var(--color-bg-base);
+}
+.heritage-stats {
+    display: flex;
+    gap: 60px;
+    margin-top: 40px;
+}
+.stat strong {
+    font-family: var(--font-display);
+    font-size: 64px;
+    color: var(--color-accent);
+    display: block;
+}
+.stat span {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+}
+.timeline {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 120px;
+    padding-top: 40px;
+}
+.timeline-line {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 2px;
+    background-color: var(--color-border);
+}
+.time-node {
+    flex: 1;
+    position: relative;
+    padding-right: 20px;
+}
+.time-node .node-dot {
+    position: absolute;
+    top: -45px; left: 0;
+    width: 12px; height: 12px;
+    background-color: var(--color-bg-base);
+    border: 2px solid var(--color-border);
+    border-radius: 50%;
+}
+.time-node .year {
+    font-size: 20px;
+    font-family: var(--font-display);
+    margin-bottom: 20px;
+}
+.node-title {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.node-desc {
+    font-size: 15px;
+    color: var(--color-text-secondary);
+}
+
+/* Collection (Best Sellers) */
+.collection-section {
+    background-color: var(--color-bg-surface);
+}
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+.product-card {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+.product-image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    background-color: var(--color-bg-base);
+    background-size: cover;
+    background-position: center;
+    margin-bottom: 24px;
+    transition: transform 0.6s var(--ease-out-cubic);
+}
+.product-card:hover .product-image {
+    transform: scale(1.02);
+}
+.product-info {
+    text-align: left;
+    border-top: 1px solid var(--color-border);
+    padding-top: 20px;
+}
+.category {
+    display: inline-block;
+    border: 1px solid var(--color-border);
+    padding: 4px 12px;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+.product-name {
+    font-family: var(--font-display);
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+.product-en {
+    font-size: 13px;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+.product-desc {
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+.product-price {
+    font-size: 16px;
+    font-family: var(--font-display);
+}
+
+/* Ritual */
+.ritual-section {
+    background-color: var(--color-bg-base);
+}
+.ritual-content {
+    display: flex;
+    gap: 60px;
+}
+.ritual-list {
+    flex: 1;
+    list-style: none;
+}
+.ritual-list li {
+    display: flex;
+    border-top: 1px solid var(--color-border);
+    padding: 32px 0;
+}
+.ritual-list li:last-child {
+    border-bottom: 1px solid var(--color-border);
+}
+.ritual-list .num {
+    font-size: 14px;
+    color: var(--color-accent);
+    margin-right: 40px;
+    width: 30px;
+}
+.ritual-text strong {
+    font-family: var(--font-display);
+    font-size: 24px;
+    display: block;
+    margin-bottom: 12px;
+}
+.ritual-text p {
+    font-size: 16px;
+    color: var(--color-text-secondary);
+}
+.ritual-visual {
+    flex: 1;
+    background-color: var(--color-bg-surface);
+    background-size: cover;
+    background-position: center;
+    min-height: 500px;
+}
+
+/* Space */
+.space-section {
+    background-color: var(--color-bg-surface);
+}
+.space-visual {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-color: var(--color-bg-base);
+    overflow: hidden;
+}
+.space-parallax {
+    position: absolute;
+    top: -10%; left: -10%;
+    width: 120%; height: 120%;
+    background-size: cover;
+    background-position: center;
+    /* JS will handle parallax if needed */
+}
+.space-info {
+    position: absolute;
+    bottom: 40px; left: 40px;
+    color: #fff;
+    z-index: 2;
+}
+
+/* Footer / CTA */
+.footer-section {
+    background-color: var(--color-footer-bg);
+    color: var(--color-footer-text);
+}
+.cta-area {
+    padding-bottom: 120px;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    margin-bottom: 60px;
+}
+.footer-bottom {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+.footer-quote {
+    font-family: var(--font-display);
+    font-size: 24px;
+    max-width: 600px;
+}
+.footer-meta {
+    display: flex;
+    justify-content: space-between;
+}
+.footer-brand .logo-text {
+    font-family: var(--font-display);
+    font-size: 40px;
+    display: block;
+    margin-bottom: 16px;
+}
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: right;
+}
+.link-group a, .social-links a {
+    color: var(--color-footer-text);
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 14px;
+}
+.copyright {
+    font-size: 12px;
+    color: rgba(255,255,255,0.5);
+    margin-top: 40px;
+}
+
+/* Responsive (Mobile view) */
+@media (max-width: 768px) {
+    .hero-title { font-size: 48px; }
+    .hero-section { padding-left: 20px; }
+    .section-title { font-size: 40px; }
+    .philosophy-grid, .product-grid, .timeline {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+    .ingredient-content, .ritual-content, .footer-meta {
+        flex-direction: column;
+    }
+    .ingredient-visual { margin-top: 40px; height: 300px; }
+    .ritual-visual { min-height: 300px; margin-top: 40px; }
+    .gnb nav { display: none; }
+    .time-node { margin-bottom: 40px; padding-left: 20px; border-left: 2px solid var(--color-border); }
+    .timeline-line { display: none; }
+    .time-node .node-dot { left: -7px; top: 0; }
+    .footer-links { text-align: left; }
+    .link-group a, .social-links a { margin-left: 0; margin-right: 24px; display: inline-block; margin-bottom: 12px;}
+}
